@@ -1,0 +1,54 @@
+*{
+box-sizing: border-box;
+font-family: sans-serif;
+}
+.section{
+    margin: 0;
+    background:linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.6)) ,url(images/header-background.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 1000px;
+}
+
+.navbar{
+    transition: 0.3s;
+
+}
+.nav-item a {
+    font-size: 15px;
+}
+.nav-item i{
+    border-radius: 50%;
+    padding: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+.h{
+    font-size: 3.5rem;
+}
+.p{
+    font-size: 15px;
+}
+.inp{
+    height: 3rem;
+}
+
+.div4{
+    margin-top: 2rem;
+}
+.num{
+    height: 2em;
+    width: 4rem;
+}
+.div5{
+    background:linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.6)) ,url(images/invitation-background.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.containerfluid{
+    background-color: #222121;
+margin-bottom: 0;
+}
